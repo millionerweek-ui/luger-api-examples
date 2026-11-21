@@ -1,0 +1,38 @@
+# Luger AI — API examples
+
+[Luger](https://luger.ai) is an AI chat without needless refusals and without a subscription. Its API follows the OpenAI Chat Completions format, so the official OpenAI SDKs, Cursor, Continue and most tools work unchanged: set the base URL to `https://luger.ai/v1` and use a Luger key.
+
+- Base URL: `https://luger.ai/v1`
+- Endpoint: `POST /chat/completions` (streaming, tool calls, JSON output)
+- Model id: `luger` (routes to the current default); explicit ids are listed at https://luger.ai/developers
+- Key: Cabinet → Create key. Starts with `lgr_`, shown once. Set a monthly cap per key.
+- Billing: per token from the same balance as the chat, no subscription. Prices at https://luger.ai/pricing
+
+## Quick check
+
+```bash
+export LUGER_API_KEY=lgr_...
+bash curl.sh
+```
+
+## Python
+
+```bash
+pip install openai
+python python/chat.py
+```
+
+## Node
+
+```bash
+npm install openai
+node node/chat.mjs
+```
+
+## Cursor / Continue
+
+Settings → Models → OpenAI compatible: base URL `https://luger.ai/v1`, API key `lgr_...`, model `luger`. Chat Completions only; the Responses API is not served.
+
+## Limits
+
+Context up to 1,048,576 tokens per request, output up to 32,768 tokens; see https://luger.ai/developers for the live numbers and the per-model table.
