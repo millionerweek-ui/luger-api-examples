@@ -22,11 +22,11 @@ const res = await fetch(`${base}/chat/completions`, {
 });
 if (!res.ok) {
   console.error(`HTTP ${res.status}: ${(await res.text()).slice(0, 400)}`);
-  process.exit(1);
+  process.exitCode = 1;
 }
 let buffer = "";
 const decoder = new TextDecoder();
-for await (const chunk of res.body) {
+for await (const chunk of res.ok ? res.body : []) {
   buffer += decoder.decode(chunk, { stream: true });
   const lines = buffer.split("\n");
   buffer = lines.pop();
@@ -40,4 +40,4 @@ for await (const chunk of res.body) {
     }
   }
 }
-process.stdout.write("\n");
+if (res.ok) process.stdout.write("\n");

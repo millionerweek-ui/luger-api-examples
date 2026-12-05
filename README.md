@@ -29,6 +29,25 @@ npm install openai
 node node/chat.mjs
 ```
 
+## More examples
+
+| File | What it shows |
+|---|---|
+| `python/tools.py` | Tool calling: the model requests a function, your code runs it, the model answers |
+| `python/json_output.py` | JSON output with `response_format`, plus the token usage of the call |
+| `node/cli.mjs` | A one-file terminal chat with no dependencies; pipe a log or a diff into it |
+
+```bash
+node node/cli.mjs "why does this build fail?" < build.log
+git diff | node node/cli.mjs --model luger-v2 "review this diff for bugs"
+```
+
+## Before you spend anything
+
+- [Token counter](https://luger.ai/token-counter): tokens and price of any text, counted in your browser.
+- [Cost calculator](https://luger.ai/ai-cost-calculator): a month of pay-per-use against a $20 subscription.
+- [Answer examples](https://luger.ai/examples): what the model replies on security, code, money and writing.
+
 ## Cursor / Continue
 
 Settings → Models → OpenAI compatible: base URL `https://luger.ai/v1`, API key `lgr_...`, model `luger`. Chat Completions only; the Responses API is not served.
