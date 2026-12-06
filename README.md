@@ -8,6 +8,18 @@
 - Key: Cabinet → Create key. Starts with `lgr_`, shown once. Set a monthly cap per key.
 - Billing: per token from the same balance as the chat, no subscription. Prices at https://luger.ai/pricing
 
+## Addresses
+
+The address picks the model, so apps that only ask for a base URL need nothing else:
+
+| Base URL | Model | Use it for |
+|---|---|---|
+| `https://luger.ai/v1` | Luger1, or the id in the `model` field | the cheapest replies |
+| `https://luger.ai/v2` | Luger2 | code, tool calls, images as input |
+| `https://luger.ai/v2-pro` | Luger2 Pro | hard problems |
+
+Under `/v2` and `/v2-pro` the `model` field is ignored. The old way still works: `/v1` with `luger-v2` in the `model` field is Luger2.
+
 ## Quick check
 
 ```bash
@@ -47,6 +59,15 @@ git diff | node node/cli.mjs --model luger-v2 "review this diff for bugs"
 - [Token counter](https://luger.ai/token-counter): tokens and price of any text, counted in your browser.
 - [Cost calculator](https://luger.ai/ai-cost-calculator): a month of pay-per-use against a $20 subscription.
 - [Answer examples](https://luger.ai/examples): what the model replies on security, code, money and writing.
+
+## Free browser tools
+
+Nothing is uploaded: each one runs in your browser. The full list is at [luger.ai/tools](https://luger.ai/tools).
+
+- [JWT decoder](https://luger.ai/jwt-decoder): header, payload, dates and warnings such as `alg: none` or a missing `exp`.
+- [Hash generator](https://luger.ai/hash-generator): MD5, SHA-1, SHA-256, SHA-384 and SHA-512 of text or a file, with checksum comparison.
+- [Password generator](https://luger.ai/password-generator): random passwords with strength in bits.
+- [Character counter](https://luger.ai/character-counter): characters, words and limits of popular platforms.
 
 ## Cursor / Continue
 
