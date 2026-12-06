@@ -60,6 +60,16 @@ git diff | node node/cli.mjs --model luger-v2 "review this diff for bugs"
 - [Cost calculator](https://luger.ai/ai-cost-calculator): a month of pay-per-use against a $20 subscription.
 - [Answer examples](https://luger.ai/examples): what the model replies on security, code, money and writing.
 
+## Prompt library
+
+144 ready-to-use prompts in 24 topics: résumé, cover letter, business email, code review, SQL, Excel, studying, SEO, ads, sales, support, security and more. Square brackets mark what you replace. They work in any AI chat.
+
+- [Українською](prompts/prompts-uk.md)
+- [На русском](prompts/prompts-ru.md)
+- [In English](prompts/prompts-en.md)
+
+On the site each prompt has a button that opens the chat with the text already typed: [luger.ai/prompts](https://luger.ai/prompts).
+
 ## Free browser tools
 
 Nothing is uploaded: each one runs in your browser. The full list is at [luger.ai/tools](https://luger.ai/tools).
