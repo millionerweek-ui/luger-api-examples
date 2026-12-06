@@ -62,7 +62,7 @@ git diff | node node/cli.mjs --model luger-v2 "review this diff for bugs"
 
 ## Prompt library
 
-144 ready-to-use prompts in 24 topics: résumé, cover letter, business email, code review, SQL, Excel, studying, SEO, ads, sales, support, security and more. Square brackets mark what you replace. They work in any AI chat.
+180 ready-to-use prompts in 30 topics: résumé, cover letter, business email, code review, SQL, Python, Excel, studying, teaching, HR, marketing, presentations, Telegram, SEO, ads, sales, support, security and more. Square brackets mark what you replace. They work in any AI chat.
 
 - [Українською](prompts/prompts-uk.md)
 - [На русском](prompts/prompts-ru.md)

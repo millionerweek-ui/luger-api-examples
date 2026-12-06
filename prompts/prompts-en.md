@@ -26,6 +26,12 @@ Ready prompts by topic. Square brackets mark what to replace with your own detai
 - [Personal finance](#personal-finance)
 - [Image generation](#image-generation)
 - [Cybersecurity](#cybersecurity)
+- [Teachers](#teachers)
+- [HR and recruiting](#hr)
+- [Marketing](#marketing)
+- [Presentations](#presentations)
+- [Telegram channel](#telegram-channel)
+- [Python](#python)
 
 <a id="resume"></a>
 ## Prompts for a résumé
@@ -1058,3 +1064,261 @@ On the server [description] we noticed [what exactly]. Make a plan for the first
 ```
 
 [Open the topic page](https://luger.ai/prompts/cybersecurity?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
+
+<a id="teachers"></a>
+## Prompts for teachers
+
+Prompts for teachers: a lesson plan, a quiz with an answer key, three ways to explain a hard topic, tasks at three levels, a grading rubric and a note to parents.
+
+**A lesson plan**
+
+```text
+Write a lesson plan for [subject], grade [grade], on the topic '[topic]'. Length: [minutes] minutes. Give the aim in one sentence, the stages with timings, questions for the students at each stage, one pair task and homework. Do not invent textbook page numbers.
+```
+
+**A quiz with an answer key**
+
+```text
+Write a 10-question quiz on '[topic]' for grade [grade]. Seven multiple-choice questions with four options each, three open ones. Order them from easy to hard. The wrong options should reflect typical student mistakes. End with an answer key and a short explanation for each answer.
+```
+
+**Explaining a hard topic**
+
+```text
+Explain '[topic]' to grade [grade] students in three ways: with an everyday example, with an analogy and with a worked problem, step by step. For each way give one question that shows whether a student understood. Avoid terms this grade has not met yet.
+```
+
+**Tasks at three levels**
+
+```text
+Here is a task on '[topic]': [task]. Turn it into three versions: basic, intermediate and advanced. The learning aim must stay the same; only the amount of support and the volume change. For each version give the answer and a criterion that shows the student has managed it.
+```
+
+**A grading rubric**
+
+```text
+Write a grading rubric for this piece of work: [type of work, such as an essay or a project] on '[topic]', grade [grade]. A table with four criteria, each with descriptions of three levels (strong, adequate, beginning) and the points. Word it so that students can check their own work. Maximum: [points] points.
+```
+
+**A note to parents**
+
+```text
+Write a note to a student's parents. Situation: [what happened or what they need to know]. A calm, respectful tone with no judgement of the child's character. Structure: the fact, what the school has already done, what I ask of the parents, how to reach me. Up to 120 words. Add no details that are not in the situation.
+```
+
+[Open the topic page](https://luger.ai/prompts/teachers?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
+
+<a id="hr"></a>
+## Prompts for HR and recruiters
+
+Prompts for HR and recruiters: a job posting, interview questions, résumé screening against requirements, a rejection note, an onboarding plan and feedback.
+
+**A job posting**
+
+```text
+Write a job posting for [position] at a company that [what the company does]. Tasks: [tasks]. Requirements: [requirements]. Terms: [work format, salary range, other]. Structure: what you will do, what you need to know, what we offer, how to apply. No clichés such as 'a friendly team'. Up to 250 words.
+```
+
+**Interview questions**
+
+```text
+Write 10 interview questions for [position]. Key skills: [skills]. Five about past experience ('tell me about a time when…'), three situational, two about motivation. For each one add what a strong answer contains and what in an answer is a warning sign.
+```
+
+**Résumé screening**
+
+```text
+Here are the job requirements: [requirements]. Here is the candidate's résumé: [résumé]. Build a table: requirement, whether the résumé confirms it, the quote from the résumé. Then give three questions to probe the gaps. Judge experience and skills only; ignore age, gender, photo and marital status.
+```
+
+**A rejection note**
+
+```text
+Write a polite rejection to a candidate for [position] after this stage: [résumé, interview or test task]. The reason that may be named: [reason]. Thank them for their time, state the decision in the second sentence, give one concrete piece of advice if it fits. No 'we will call you' promises. Up to 90 words.
+```
+
+**A 30-day onboarding plan**
+
+```text
+Write a 30-day onboarding plan for a new hire in the role of [position]. Team: [the team and its processes]. Split it into weeks: what to learn, whom to meet, which task to complete, how we check the result. Separately list what the manager must prepare before day one.
+```
+
+**Feedback for an employee**
+
+```text
+Help me prepare a conversation with an employee. Situation: [what happened, facts only]. Goal of the talk: [what I want to achieve]. Draft a plan: how to open, how to describe the facts without judgement, which questions to ask, what to agree on at the end. Give sample phrases and three wordings to avoid.
+```
+
+[Open the topic page](https://luger.ai/prompts/hr?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
+
+<a id="marketing"></a>
+## Prompts for marketers
+
+Prompts for marketers: customer segments, positioning, a month of content, a newsletter email, a competitor comparison and hypotheses for A/B tests.
+
+**Customer segments**
+
+```text
+Describe three customer segments for [product] in the [country or city] market. For each: who they are, what job they are getting done, what stops them before buying, where they look for information, which message will work on them. Mark what is an assumption that needs checking with a survey or data.
+```
+
+**Positioning**
+
+```text
+Write a positioning statement for [product]. Audience: [audience]. Competitors: [competitors]. Our differences: [differences]. Give three versions on this frame: for whom, which problem it solves, how it differs, why that is believable. Up to 40 words each, without the words 'unique' and 'best'.
+```
+
+**A month of content**
+
+```text
+Build a four-week content plan for [business] on these channels: [channels]. Goal: [goal]. Audience: [audience]. A table: date, topic, format, main point, call to action. Split it so: half useful content, a third trust (reviews, how the work is done), the rest sales. No topic may repeat.
+```
+
+**A newsletter email**
+
+```text
+Write a newsletter email. Occasion: [a new product, an offer or a useful piece]. Subscribers: [who they are]. Give five subject lines of up to 45 characters and a body of up to 150 words with one action button. The first sentence must say why to read on. Take terms and numbers only from here: [terms].
+```
+
+**A competitor comparison**
+
+```text
+Here is what I know about the competitors: [names, prices, promises from their sites]. Our product: [description]. Build a comparison table: audience, main promise, price, strengths, weak spots. Then name two niches the competitors leave open. Rely only on the data given; do not fill gaps with guesses.
+```
+
+**A/B test hypotheses**
+
+```text
+Page: [a description of the page or its text]. Target action: [action]. Current conversion: [number]%. Propose six A/B test hypotheses in the form 'if we change X, Y will grow because Z'. Order them by expected effect and effort. For each one name the metric to judge the result by.
+```
+
+[Open the topic page](https://luger.ai/prompts/marketing?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
+
+<a id="presentations"></a>
+## Prompts for presentations
+
+Prompts for presentations: a slide outline, short slide text, timed speaker notes, an opening and a close, a data slide and questions from the audience.
+
+**A slide outline**
+
+```text
+Outline a presentation on '[topic]' for [audience]. Goal: [what the listeners should do or decide afterwards]. Time: [minutes] minutes. List the slides: a headline that states a claim and one main point for each. No more than one slide per minute. Open with the listener's problem, not with a story about yourself.
+```
+
+**Slide text**
+
+```text
+Here is a draft of the content: [text]. Turn it into slide text: for each slide a headline of up to eight words that states the conclusion, and up to three bullets of 6–8 words. Move whatever does not fit into the speaker notes. Do not change numbers or facts.
+```
+
+**Speaker notes**
+
+```text
+Here are the slides: [list of slides]. Write the talk for [minutes] minutes in spoken language and short sentences. For each slide: what to say and how to move to the next one. Assume 120 words a minute and show the time for each slide.
+```
+
+**An opening and a close**
+
+```text
+A presentation on '[topic]' for [audience]. Suggest five 30-second openings: a question, a fact, a short story, a problem, a surprising claim. And three closes with this call to action: [what the listeners should do]. Use only the numbers I give here: [data].
+```
+
+**A data slide**
+
+```text
+Here is the data: [table or figures]. The conclusion to show: [conclusion]. Advise which chart type to choose and why, what to keep on the slide and what to remove. Write a headline that states the conclusion and a caption for the chart. If the data does not support the conclusion, say so plainly.
+```
+
+**Questions from the audience**
+
+```text
+I am presenting '[topic]' to [audience]. Main points: [points]. List the ten most likely questions, three of them awkward. Give an answer of up to 60 words for each. Where the answer needs data I have not given, mark exactly what I should prepare.
+```
+
+[Open the topic page](https://luger.ai/prompts/presentations?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
+
+<a id="telegram-channel"></a>
+## Prompts for a Telegram channel
+
+Prompts for a Telegram channel: a concept and a name, a post, a month of content, a promo post for other channels, a pinned post and polls.
+
+**A concept and a name**
+
+```text
+Help me think through a Telegram channel about [topic]. Author: [who I am and what I can do]. Audience: [for whom]. Give three concepts: the channel in one sentence, five regular sections, posting frequency, how it differs from similar ones. For each add three names and a channel description of up to 255 characters.
+```
+
+**A channel post**
+
+```text
+Write a post for a Telegram channel about [channel topic]. Post topic: [topic]. Facts: [facts]. The first line must hook and make sense in a notification. Then paragraphs of 2–3 sentences and a question to readers at the end. Up to 900 characters, no more than two emoji, no hashtags.
+```
+
+**A month of posts**
+
+```text
+Build a 30-day content plan for a Telegram channel about [topic], [number] posts a week. Sections: [sections]. A table: day, section, topic, format (text, poll, photo, voice), purpose of the post. No topic may repeat. Plan one post a week that people will want to forward to friends.
+```
+
+**A promo post**
+
+```text
+Write a promo post about my channel to place in other Telegram channels. My channel: [what it is about and for whom]. Best posts: [topics]. Give three versions of up to 500 characters: by benefit, by an interesting fact from the channel, by a pick of posts. End with a call to subscribe. Promise nothing the channel does not deliver.
+```
+
+**A pinned post**
+
+```text
+Write a pinned post for the Telegram channel [name]. What the channel is about: [topic]. Author: [who]. What is in it: [sections and the most useful posts]. Structure: who will find it useful, what is posted and how often, where to start reading, how to reach the author. Up to 700 characters.
+```
+
+**Polls**
+
+```text
+Come up with ten polls for a Telegram channel about [topic]. Audience: [who reads it]. For each: the question, 3–4 answer options and how the result helps the author (a topic for the next post, a clearer picture of the audience). Avoid questions everyone would answer the same way.
+```
+
+[Open the topic page](https://luger.ai/prompts/telegram-channel?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
+
+<a id="python"></a>
+## Prompts for Python
+
+Prompts for Python work: a script for a task, reading a traceback, data handling in pandas, pytest tests, a refactor with type hints and speeding code up.
+
+**A script for a task**
+
+```text
+Write a Python [version] script that [what it should do]. Input: [format and a sample]. Output: [what is needed]. Use only the standard library where third-party packages can be avoided. Add error handling for files and the network, command-line arguments through argparse and a sample run.
+```
+
+**Reading a traceback**
+
+```text
+Here is the Python code: [code]. Here is the full error text: [traceback]. Explain what the error means and which line holds the real cause. Give the corrected fragment and say how to check that the problem is gone. If the diagnosis needs more data, say exactly what to print or log.
+```
+
+**Data handling in pandas**
+
+```text
+I have a DataFrame with these columns: [columns and types]. I need to: [what to compute or reshape]. Write pandas code without row loops wherever possible. Explain each step in one sentence and show what the result looks like on a five-row sample. Say how missing values will behave.
+```
+
+**pytest tests**
+
+```text
+Here is a function: [code]. Write pytest tests: normal cases, boundary values, invalid input. Use parametrize where the checks are alike. Each test name must say what it checks. If the function's behaviour is ambiguous anywhere, list that separately instead of guessing.
+```
+
+**A refactor with type hints**
+
+```text
+Here is Python code: [code]. Refactor it without changing behaviour: clear names, short functions, type hints, docstrings for public functions. After the code list the changes and say why each was made. Add no new dependencies and keep the signatures of the functions called from outside: [function names].
+```
+
+**Speeding code up**
+
+```text
+This Python code is slow: [code]. Data size: [how many rows or items]. Find the bottlenecks and explain why they are slow. Propose up to three changes ordered by expected gain, and show how to time it before and after with timeit or cProfile. Do not optimise what does not affect the run time.
+```
+
+[Open the topic page](https://luger.ai/prompts/python?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts) · [Try it in Luger](https://luger.ai/?lang=en&utm_source=github&utm_medium=repo&utm_campaign=prompts)
