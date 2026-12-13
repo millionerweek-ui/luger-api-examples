@@ -60,6 +60,15 @@ git diff | node node/cli.mjs --model luger-v2 "review this diff for bugs"
 - [Cost calculator](https://luger.ai/ai-cost-calculator): a month of pay-per-use against a $20 subscription.
 - [Answer examples](https://luger.ai/examples): what the model replies on security, code, money and writing.
 
+## Client setup
+
+Luger works as a custom OpenAI-compatible provider in 27 clients. Each page lists the menu path, the fields and the values to paste: [integrations/](integrations/README.md).
+
+- Roleplay and character chat: [SillyTavern](integrations/sillytavern.md), [JanitorAI](integrations/janitorai.md), [Chub AI](integrations/chub.md), [RisuAI](integrations/risuai.md), [Agnai](integrations/agnai.md), [KoboldAI Lite](integrations/koboldai-lite.md)
+- Chat clients: [Open WebUI](integrations/open-webui.md), [LibreChat](integrations/librechat.md), [Chatbox](integrations/chatbox.md), [Cherry Studio](integrations/cherry-studio.md), [LobeChat](integrations/lobechat.md), [TypingMind](integrations/typingmind.md), [Jan](integrations/jan.md), [AnythingLLM](integrations/anythingllm.md), [big-AGI](integrations/big-agi.md)
+- Code editors and agents: [Cline](integrations/cline.md), [Continue](integrations/continue.md), [Aider](integrations/aider.md), [Zed](integrations/zed.md), [OpenCode](integrations/opencode.md)
+- SDKs and automation: [OpenAI SDK](integrations/openai-sdk.md), [LangChain](integrations/langchain.md), [LlamaIndex](integrations/llamaindex.md), [LiteLLM](integrations/litellm.md), [Vercel AI SDK](integrations/vercel-ai-sdk.md), [n8n](integrations/n8n.md), [Obsidian Copilot](integrations/obsidian-copilot.md)
+
 ## Prompt library
 
 180 ready-to-use prompts in 30 topics: résumé, cover letter, business email, code review, SQL, Python, Excel, studying, teaching, HR, marketing, presentations, Telegram, SEO, ads, sales, support, security and more. Square brackets mark what you replace. They work in any AI chat.
